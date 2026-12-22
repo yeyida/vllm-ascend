@@ -12,11 +12,7 @@ vLLM Ascend supports multiple quantization methods. This guide provides instruct
 
 !!! warning "MTP mixed quantization"
 
-    Quantized deployment currently supports only W8A8 with float-quantized MTP
-    layers for DeepSeek-R1. Mixed quantization of the target and MTP layers is
-    not supported and can fail during engine startup. When converting the model
-    with ModelSlim, select float quantization for the MTP part before enabling
-    MTP serving.
+    Quantized deployment currently supports only W8A8 with float-quantized MTP layers for DeepSeek-R1. Mixed quantization of the target and MTP layers is not supported and can fail during engine startup. When converting the model with ModelSlim, select float quantization for the MTP part before enabling MTP serving.
 
 ## Quantization Tools
 

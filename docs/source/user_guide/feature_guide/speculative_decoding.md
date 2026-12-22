@@ -332,10 +332,7 @@ For a target that uses an assistant, such as Gemma 4, set `model` in the
 
 !!! warning "MTP mixed quantization"
 
-    For DeepSeek-R1 quantized deployment, use W8A8 for the target model and
-    float quantization for the MTP layers. Mixed quantization of the MTP layers
-    is not supported. See the [Quantization Guide](quantization.md)
-    for the ModelSlim configuration guidance.
+    For DeepSeek-R1 quantized deployment, use W8A8 for the target model and float quantization for the MTP layers. Mixed quantization of the MTP layers is not supported. See the [Quantization Guide](quantization.md) for the ModelSlim configuration guidance.
 
 #### DFlash
 
